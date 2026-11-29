@@ -2,8 +2,7 @@
 
 
 <p align="center"> 
-  <img width="491" height="163" alt="tumblr_bc4b1f1dfcb0ec44a89fbb362fff1f07_4065ed82_500" src="https://github.com/user-attachments/assets/06fffdc9-2599-48ac-9881-4b1911ad91b2" />
-<p align="center"> 
+<img width="418" height="216" alt="guy" src="https://github.com/user-attachments/assets/83571c60-332f-4c51-b6f1-d05c34576e27" />
 <blockquote>creds 2 bluepoch . github previously known as 'bucketof-foolz'</blockquote>
 <br />
 <p align="center"> 
