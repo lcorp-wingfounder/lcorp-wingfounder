@@ -6,6 +6,7 @@
   
 <p align="center"> 
 <img width="418" height="216" alt="guy" src="https://github.com/user-attachments/assets/83571c60-332f-4c51-b6f1-d05c34576e27" />
+  <hr>
 <blockquote>creds 2 bluepoch . github previously known as 'bucketof-foolz'</blockquote>
 <br />
 <p align="center"> 
